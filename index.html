@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CinéExplorer - Découvrez vos films préférés</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">🎬 CinéExplorer</h1>
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Rechercher un film..." class="search-input">
+                <button class="search-btn">🔍</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <section class="filters">
+                <h2>Filtrer par genre</h2>
+                <div class="filter-buttons" id="filterButtons">
+                    <button class="filter-btn active" data-genre="all">Tous</button>
+                </div>
+            </section>
+
+            <section class="movies-grid" id="moviesGrid">
+                <!-- Les cartes de films seront générées ici -->
+            </section>
+        </div>
+    </main>
+
+    <div class="modal" id="movieModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-body" id="modalBody">
+                <!-- Contenu du modal -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
